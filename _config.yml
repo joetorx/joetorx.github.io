@@ -1,12 +1,12 @@
-url: https://joetorx.github.io
+url: https://www.joeltorres.net
 title: Joel Torres
 description: Tech musings and other tales
-author: Joel Torres
-email: joel@joeltorres.net
 
 theme: minima
+
 github_username: joetorx
 linkedin_username: joetorx
+email: joel@joeltorres.net
 
 plugins:
   - jekyll-feed
@@ -18,3 +18,4 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - Makefile
+  - CNAME
